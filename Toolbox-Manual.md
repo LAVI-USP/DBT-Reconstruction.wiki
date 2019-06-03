@@ -52,11 +52,11 @@ The whole geometry was designed to reconstruct the right breast. In our system, 
 
 The global coordinate system origin `(X=0, Y=0, Z=0)` is located at the detector plane, next to the chest wall and along with the lateral profile, as shown in the figure below.
 
-![Imgur](https://i.imgur.com/byWfh1Ml.png)
+![Imgur](https://i.imgur.com/byWfh1Ml.png?1)
 
 The detector coordinate system `(x=0, y=0)`, and the image coordinate system `(i=1,j=1)` are also located at the detector plane, as demonstrates the figure below. The origin of the image coordinate system refers to the cell 1 of Matlab. 
 
-![Imgur](https://i.imgur.com/foQHVj5l.png)
+![Imgur](https://i.imgur.com/foQHVj5m.png)
 
 **Note** that if you want to implement geometries, which the detector rotates, e.g. Hologic, you must use the `projectionDD.m` and `backprojectionDD.m`. These codes implement this rotation.
 
