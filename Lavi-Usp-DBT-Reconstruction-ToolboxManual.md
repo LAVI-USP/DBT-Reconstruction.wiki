@@ -1,0 +1,3 @@
+## 1. Preamble
+
+This toolbox was developed at the Computer Vision Laboratory (_Laboratório de Visão Computacional_ - [LAVI](http://iris.sel.eesc.usp.br/lavi/)), at the University of São Paulo, São Carlos. The proposed toolbox was developed on [MATLAB](www.mathworks.com) and is intended for academic usage, please review the [license file](https://github.com/LAVI-USP/DBT-Reconstruction/blob/master/LICENSE). This is the first version of this manual, so if you have any concern, suggestion, bug report, please send me an email.
