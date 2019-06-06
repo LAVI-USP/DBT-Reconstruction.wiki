@@ -1,4 +1,3 @@
-# Working in progress    
 
 ## 1. Preamble
 
@@ -87,3 +86,5 @@ The detector coordinate system `(x=0, y=0)`, and the image coordinate system `(i
 ![Imgur](https://i.imgur.com/foQHVj5m.png)
 
 **Note** that if you want to implement geometries, which the detector rotates, e.g. Hologic, you must use the `projectionDD.m` and `backprojectionDD.m`. These codes implement this rotation.
+
+**Please**, report any bug on this manual or in the codes.
